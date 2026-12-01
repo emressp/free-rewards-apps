@@ -14,6 +14,10 @@
   --cash-accent: #e2c36b;
   --actus: #141326;
   --actus-accent: #7de0c6;
+  --token: #141c2c;
+  --token-accent: #ffb85c;
+  --grocery: #3a1f22;
+  --grocery-accent: #f0d19a;
   --focus: #1d4ed8;
   --warn: #f3e6c8;
   --warn-ink: #3d2e0a;
@@ -212,6 +216,8 @@ h3 { letter-spacing: -0.02em; }
 .card-top.iphone { background: var(--iphone); }
 .card-top.cash { background: var(--cash); }
 .card-top.actus { background: var(--actus); }
+.card-top.token { background: var(--token); }
+.card-top.grocery { background: var(--grocery); }
 .card-top svg { width: 92px; height: 92px; }
 .card-body { padding: 26px 26px 28px; display: flex; flex-direction: column; flex: 1; }
 .app-name {
@@ -251,6 +257,8 @@ h3 { letter-spacing: -0.02em; }
 .iphone-card li::before { background: var(--iphone-accent); }
 .cash-card li::before { background: var(--cash-accent); }
 .actus-card li::before { background: var(--actus-accent); }
+.token-card li::before { background: var(--token-accent); }
+.grocery-card li::before { background: var(--grocery-accent); }
 .cta {
   display: block;
   text-align: center;
@@ -267,6 +275,8 @@ h3 { letter-spacing: -0.02em; }
 .iphone-card .cta, a.cta.iphone { background: var(--iphone); color: #f4efe6; }
 .cash-card .cta, a.cta.cash { background: var(--cash-accent); color: var(--cash); }
 .actus-card .cta, a.cta.actus { background: var(--actus-accent); color: var(--actus); }
+.token-card .cta, a.cta.token { background: var(--token-accent); color: var(--token); }
+.grocery-card .cta, a.cta.grocery { background: var(--grocery-accent); color: var(--grocery); }
 .cta.secondary {
   background: transparent;
   color: var(--ink);
@@ -303,6 +313,8 @@ a:focus-visible,
   min-height: 200px;
 }
 .feature-art.actus { background: var(--actus); }
+.feature-art.token { background: var(--token); }
+.feature-art.grocery { background: var(--grocery); }
 .feature-art svg { width: 110px; height: 110px; }
 .feature-body { padding: 28px 30px; display: flex; flex-direction: column; }
 .feature-body .cta { max-width: 280px; }
